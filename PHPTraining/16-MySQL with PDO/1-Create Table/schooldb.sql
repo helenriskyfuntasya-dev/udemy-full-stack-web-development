@@ -1,0 +1,17 @@
+CREATE DATABASE schooldb;
+
+USE schooldb;
+
+CREATE TABLE student (
+    ID INT AUTO_INCREMENT PRIMARY KEY,
+    NAME VARCHAR(100)
+);
+
+INSERT INTO student (NAME)
+VALUES ('Helen');
+
+INSERT INTO student (NAME)
+VALUES ('Andi');
+
+INSERT INTO student (NAME)
+VALUES ('Budi');
